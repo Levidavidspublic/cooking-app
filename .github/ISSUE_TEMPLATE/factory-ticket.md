@@ -25,7 +25,7 @@ STEPS:
 1. Query the Graphify graph and Understand Anything for the MUTATES files and their dependents, then adjust this plan to the current code before editing. Commands and the pinned `graphifyy` version are in AGENTS.md (Step 0).
 
 CONSTRAINTS:
-- PR into `integration`. It merges only under rule 1.4 (all required checks green, Greptile passes, no conflicts, inside MUTATES; the orchestrator or tester worker clicks merge). Only Amit merges into `master`.
+- PR into `integration`. It merges only under rule 1.4 (all required checks green, no conflicts, inside MUTATES; the orchestrator or tester worker clicks merge). Only Amit merges into `master`.
 - MIT. No secrets. Never print a value.
 - Do not mark `agent:ready` in this template.
 

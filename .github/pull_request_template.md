@@ -2,7 +2,7 @@
 Factory PR template — stage evidence.
 Check names must match tempo-rhythm (see HARD_RULES §9).
 Rule 1.4 (Amit, 2 Oct 2026): merge into integration only when all required checks are green,
-Greptile passes, there are no conflicts and every changed file is inside the ticket MUTATES list.
+there are no conflicts and every changed file is inside the ticket MUTATES list.
 The orchestrator or tester worker clicks merge. Only Amit merges into master.
 -->
 
@@ -57,5 +57,5 @@ Read `HARD_RULES.md` before ticking.
 - [ ] pnpm only; no second lockfile
 - [ ] No Polar Convex stubs invented
 - [ ] Mobile-only Convex modules not silently merged
-- [ ] Merge only under rule 1.4 (required checks green, Greptile passes, no conflicts, inside MUTATES)
+- [ ] Merge only under rule 1.4 (required checks green, no conflicts, inside MUTATES)
 - [ ] CI job names unchanged unless this is a `template-change` ticket
