@@ -22,8 +22,8 @@ four product apps — `apps/spice-web`, `apps/spice-mobile`, `apps/work-web`,
 [`docs/TEMPLATE_STATE.md`](./docs/TEMPLATE_STATE.md).
 
 License: **[MIT](./LICENSE)**. No secrets are committed. PRs go into
-`integration` and merge only under rule 1.4 (all required checks green, Greptile
-passes, no conflicts, inside the ticket MUTATES list); only Amit merges into `master`.
+`integration` and merge only under rule 1.4 (all required checks green,
+no conflicts, inside the ticket MUTATES list); only Amit merges into `master`.
 
 ## Use this template
 
